@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Royal Élysium</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="header-container">
+    <div class="logo">
+      <div class="logo-icon">👑</div>
+      <div class="logo-text">
+        <span class="logo-name">The Royal Élysium</span>
+        <span class="logo-tagline">Ultra Lavish Dining</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#areas" class="nav-link">Experiences</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#booking" class="nav-link">Reservations</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="book-now-btn" onclick="scrollToBooking()">Book Now</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">
+      <span class="title-line">Experience</span>
+      <span class="title-main">Luxury Dining</span>
+    </h1>
+    <p class="hero-description">
+      An extravagant restaurant booking experience featuring live concerts,
+      candle-light dining and premium VIP lounge reservations.
+    </p>
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="scrollToBooking()">Reserve Table</button>
+      <button class="btn-secondary" onclick="scrollToMenu()">View Menu</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="container about-grid">
+      <div class="about-image">
+      <img src="../assets/re.jpeg" alt="Restaurant Interior">
+    </div>
+    <div class="about-content">
+      <span class="section-tag">About Us</span>
+      <h2 class="section-title">
+        Where Elegance Meets <span class="highlight">Perfection</span>
+      </h2>
+      <p class="about-text">
+        The Royal Élysium offers world-class fine dining with immersive
+        ambiance and curated experiences.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section id="areas" class="areas">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Exclusive Experiences</h2>
+    </div>
+
+    <div class="areas-grid">
+      <div class="area-card">
+        <div class="area-image">
+          <img src="../assets/live.jpeg" alt="Live Concert">
+        </div>
+        <div class="area-content">
+          <h3>🎭 Live Concert Hall</h3>
+          <p>Book seats for world-class performances.</p>
+        </div>
+      </div>
+
+      <div class="area-card">
+        <div class="area-image">
+          <img src="../assets/candle.jpeg" alt="Candle Light">
+        </div>
+        <div class="area-content">
+          <h3>🕯 Candle Light Dining</h3>
+          <p>Romantic intimate dinner experiences.</p>
+        </div>
+      </div>
+
+      <div class="area-card">
+        <div class="area-image">
+          <img src="../assets/see.png" alt="VIP Lounge">
+        </div>
+        <div class="area-content">
+          <h3>👑 VIP Premium Lounge</h3>
+          <p>Exclusive luxury seating with butler service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Signature Menu</h2>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="menu-item-image">🥩</div>
+        <div class="menu-item-content">
+          <h4>Imperial Steak</h4>
+          <span class="menu-price">$55</span>
+          <p>Premium grilled steak with royal spices.</p>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-image">🍰</div>
+        <div class="menu-item-content">
+          <h4>Golden Élysium Cake</h4>
+          <span class="menu-price">$18</span>
+          <p>Signature gold dessert delight.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="booking">
+  <div class="container">
+    <div class="booking-form-wrapper">
+      <form class="booking-form" onsubmit="handleSubmit(event)">
+        <h3>Reserve Your Table</h3>
+
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        
+
+        <div class="form-row">
+          <div class="form-group">
+            <input type="date" required>
+          </div>
+          <div class="form-group">
+            <input type="number" placeholder="Guests" required>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 The Royal Élysium | Designed by Manish</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function handleSubmit(e){
+  e.preventDefault();
+  alert("🎉 Booking Request Submitted Successfully!");
+}
+
+function scrollToBooking(){
+  document.getElementById("booking").scrollIntoView({behavior:"smooth"});
+}
+
+function scrollToMenu(){
+  document.getElementById("menu").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
